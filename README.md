@@ -2,7 +2,7 @@
 
 A desktop task management application built with Python, Tkinter, and SQLite as part of the SE2 · IT – Advanced Programming Tools course.
 
-**Team:** Sandy Hany, Heba Hesham, Belal Hossam, Adam Eslam
+**Team:** Sandy Hany, Heba Hesham, Belal Hossam, Adam Eslam,Hamza Ashraf
 
 ## Overview
 
@@ -28,5 +28,4 @@ To-Do List Manager is designed to keep daily tasks organized in one local worksp
 - `main.py` — Application entry point
 - `app.py` — Tkinter user interface, task operations, search, filtering, and CSV export
 - `database.py` — SQLite connection, schema creation, and CRUD queries
-- `requirements.txt` — Environment notes (standard library only)
 - `.gitignore` — Excludes local runtime files such as `data/` and `__pycache__/`
