@@ -1,21 +1,32 @@
 # To-Do List Manager
 
-SE2 · IT – Advanced Programming Tools  
-Sandy Hany, Heba Hesham, Belal Hossam, Adam Eslam
+A desktop task management application built with Python, Tkinter, and SQLite as part of the SE2 · IT – Advanced Programming Tools course.
 
-## Run the program
+**Team:** Sandy Hany, Heba Hesham, Belal Hossam, Adam Eslam
 
-Extract the ZIP somewhere you can save files, open a terminal beside `main.py`, and run `python main.py` (or `py main.py` on Windows). Requires Python 3.10+ with Tkinter and SQLite (no extra pip packages).
+## Overview
 
-## Try a task
+To-Do List Manager is designed to keep daily tasks organized in one local workspace without relying on external servers or complex setups. Every task can hold a title, description, priority level, due date, and completion status, all stored automatically in a local SQLite database.
 
-1. Type “Lab report” in Quick Add and press Enter. Leave the deadline empty or use a date like `2028-02-29`.
-2. Click Edit on the card, add “Bring diagrams”, and save.
-3. Search for “diagrams” to confirm matching works on descriptions too.
-4. Click the circle to mark it done; to undo, open Completed and click the check mark.
+## Key Features
 
-If a card looks missing, filters are probably hiding it—clear search and reset both filters to All.
+- **Task management:** Add tasks quickly, edit full details (title, description, deadline, priority), mark items as completed or reopen them, and delete tasks with confirmation.
+- **Smart organization:** Automatic list ordering prioritizes open tasks first, then High priority items, followed by the nearest due date.
+- **Search and filtering:** Search across both task titles and descriptions, and filter the view by status (All / Completed) and priority level.
+- **Local storage:** Tasks persist automatically inside `data/tasks.db` between sessions.
+- **CSV export:** Export only the currently visible/filtered tasks to a CSV file for reporting or sharing.
 
-## Data and export
+## Tech Stack
 
-First launch creates `data/tasks.db` inside the project folder. Close the app before copying that file. **Export current view** writes a CSV containing only the currently filtered tasks.
+- **Language:** Python 3.10+
+- **GUI:** Tkinter
+- **Database:** SQLite3 (built into Python)
+- **Dependencies:** Standard library only (no external pip packages required)
+
+## Project Structure
+
+- `main.py` — Application entry point
+- `app.py` — Tkinter user interface, task operations, search, filtering, and CSV export
+- `database.py` — SQLite connection, schema creation, and CRUD queries
+- `requirements.txt` — Environment notes (standard library only)
+- `.gitignore` — Excludes local runtime files such as `data/` and `__pycache__/`
